@@ -49,3 +49,6 @@ eCommerce behavior data from multi category store(2019-Oct):
 - `images/` — изображения (скриншоты)
 - `powerbi/` — интерактивный дашборд
 - `insights.md` — расширенные выводы
+
+## Kaggle Notebook
+Ноутбук с анализом доступен на Kaggle: [Funnel & Retention Analysis](https://www.kaggle.com/code/kimgunage/economerce/notebook)
